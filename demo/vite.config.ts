@@ -6,6 +6,8 @@ import { defineConfig } from 'vite';
 const src = (p: string) => fileURLToPath(new URL(`../src/${p}`, import.meta.url));
 
 export default defineConfig({
+  // GitHub Pages では /ai-bridge/ の下に置かれるので、相対パスにする
+  base: './',
   plugins: [react()],
   resolve: {
     alias: [

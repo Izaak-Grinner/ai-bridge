@@ -7,6 +7,8 @@ API キー・サーバー・MCP は使わない。静的サイトのままで動
 - **エージェント型**: `window.<名前>.set({...})` か、URL のパラメーター (`?size=20&shape=pill`)
 - **安全に反映**: どの入口も、スキーマで検証してから反映する (範囲に丸める・知らない項目は無視・どちらも報告)。AI が変えた項目だけを取り消せる
 
+デモ (名札メーカー): https://izaak-grinner.github.io/ai-bridge/
+
 ## 入れ方
 
 npm には公開していない (npm の `ai-bridge` は別のライブラリ)。GitHub の Releases から入れる。pnpm なら `pnpm add <URL>`。
