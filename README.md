@@ -1,4 +1,4 @@
-# ai-bridge (仮の名前)
+# ai-bridge
 
 利用者が自分の AI (ChatGPT・Gemini・Claude などのチャット、ブラウザを操作する AI エージェント) に、Web アプリの設定を変えてもらうための小さなライブラリ。
 API キー・サーバー・MCP は使わない。静的サイトのままで動く。
@@ -6,6 +6,14 @@ API キー・サーバー・MCP は使わない。静的サイトのままで動
 - **チャット型**: 依頼文とプレビュー画像をコピー → AI の返答を貼り付けると反映
 - **エージェント型**: `window.<名前>.set({...})` か、URL のパラメーター (`?size=20&shape=pill`)
 - **安全に反映**: どの入口も、スキーマで検証してから反映する (範囲に丸める・知らない項目は無視・どちらも報告)。AI が変えた項目だけを取り消せる
+
+## 入れ方
+
+npm には公開していない (npm の `ai-bridge` は別のライブラリ)。GitHub の Releases から入れる。pnpm なら `pnpm add <URL>`。
+
+```bash
+npm install https://github.com/Izaak-Grinner/ai-bridge/releases/download/v0.1.0/ai-bridge-0.1.0.tgz
+```
 
 ## 構成
 
@@ -128,4 +136,7 @@ URL: `?name=ねこ&bg=ffd6e7` (項目名か別名) か `?s=<JSON>`。読んだ�
 - [ ] 依頼文と画像をまとめてコピー (ClipboardItem に text/plain と image/png。貼り先の対応を確認してから)
 - [ ] script タグ版 (IIFE)・既定の UI 部品
 - [ ] WebMCP のアダプター (`document.modelContext` があるときだけ)
-- [ ] 正式な名前を決める
+
+## ライセンス
+
+[MIT](LICENSE)
